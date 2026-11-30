@@ -46,7 +46,7 @@ const DIAS = {
     texto: [
       "Empezamos el calendario con este regalo que creo que me va a gustar más a mí que a ti.",
       "Sé que es una frikada, pero hacer 24 regalos sin gastarme 2000 euros no es fácil, y para algo me tiene que servir saber programar.",
-      "Así que ahora me dejas el móvil y 5 minutos y te enseño tu séptimo regalo."
+      "Así que cuando nos veamos me dejas el móvil un momento y te enseñaré tu primer regalo."
     ],
     lista: []
   },
