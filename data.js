@@ -24,7 +24,11 @@ const DIAS = {
   },
   5: {
     foto: "img/dia-04.jpg",
-    texto: "Más vale, de verdad, más vale que tengas la boca ya bien como para disfrutar este regalo. Somos unos gordos, así que no va a ser el único regalo relacionado con la comida. Espero que compartas.",
+    texto: [
+      "Este regalo creo que me va a servir más a mí que a ti.",
+      "Es un regalo para llevar en el coche y seguro que te pone de buen humor en esas noches que no tenemos nada que hacer y te me quedas medio dormida o te pones de mal humor.",
+      "Cuando te pase a buscar, busca en el maletero."
+    ],
     lista: []
   },
   20: {
