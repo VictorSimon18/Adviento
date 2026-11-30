@@ -12,7 +12,7 @@
   <text x="500" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#3a2a1a">por una peli</text>
   <line x1="260" y1="292" x2="740" y2="292" stroke="#d4a63a" stroke-width="3"/>
   <text x="500" y="336" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#1f7a4d">(para cuando salga una peli guapa en el cine)</text>
-  <text x="500" y="380" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="3" fill="#8a6516">10 · 12 · 2026</text>
+  <text x="500" y="380" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="3" fill="#8a6516">3 · 12 · 2026</text>
   <!-- palomitas -->
   <g transform="translate(105,175)" stroke="#8a1a22" stroke-width="3" stroke-linejoin="round">
     <g fill="#fff3c4" stroke="#c9a23a"><circle cx="30" cy="30" r="20"/><circle cx="62" cy="20" r="22"/><circle cx="92" cy="32" r="20"/><circle cx="46" cy="46" r="18"/><circle cx="78" cy="48" r="18"/></g>

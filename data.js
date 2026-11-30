@@ -1,12 +1,12 @@
 // Contenido editable de cada día. "foto" = ruta de la imagen; "lista" = elementos (puede ir vacía).
 // Opcional: "texto" = mensaje.
 const DIAS = {
-  3: {
+  10: {
     foto: "img/dia-01.jpg",
     texto: "Este es un regalo que veo necesario para nuestro coche. Esto lo estoy preparando con tiempo, así que espero que tengamos ya la manta, porque este regalo combina muy bien con ella. A ver si te gusta, por lo menos no se te romperá el cuello cuando te duermas.",
     lista: []
   },
-  2: {
+  4: {
     foto: "img/dia-02.jpg",
     cubrir: true,
     vale: { ruta: "img/vale-cena.svg", archivo: "vale-cena.png", alt: "Vale por una cena o comida guarra, igual más adelante hay alguna cena mejor... se puede canjear cuando la jefa quiera" },
@@ -64,7 +64,7 @@ const DIAS = {
     ],
     lista: []
   },
-  10: {
+  3: {
     foto: "img/dia-10.jpg",
     cubrir: "center 10%",
     vale: { ruta: "img/vale-peli.svg", archivo: "vale-peli.png", alt: "Vale por una peli, para cuando salga una peli guapa en el cine" },
@@ -114,7 +114,7 @@ const DIAS = {
     ],
     lista: []
   },
-  4: {
+  2: {
     foto: "img/dia-20.jpg",
     texto: [
       "Cuando empecé a salir contigo dejé la ludopatía, pero este regalo tiene que ver con ella (en mayor o menor medida).",

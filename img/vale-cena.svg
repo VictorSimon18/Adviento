@@ -13,7 +13,7 @@
   <line x1="260" y1="262" x2="740" y2="262" stroke="#d4a63a" stroke-width="3"/>
   <text x="500" y="306" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#1f7a4d">igual más adelante hay alguna cena mejor...</text>
   <text x="500" y="350" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#1f7a4d">(se puede canjear cuando la jefa quiera)</text>
-  <text x="500" y="388" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#8a6516">2 · 12 · 2026</text>
+  <text x="500" y="388" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="3" fill="#8a6516">4 · 12 · 2026</text>
   <!-- hamburguesa -->
   <g transform="translate(95,175)" stroke="#6b4a12" stroke-width="3" stroke-linejoin="round">
     <path d="M8,50 Q8,6 60,6 Q112,6 112,50Z" fill="#e0a43a"/>
