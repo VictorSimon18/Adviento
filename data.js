@@ -40,7 +40,7 @@ const DIAS = {
     ],
     lista: []
   },
-  6: {
+  13: {
     foto: "img/dia-06.jpg",
     texto: "Hacer 24 regalos no es fácil, y más a ti que nunca quieres nada, así que he tenido que pensar muchas chorradas y creo que esta te va a molar.",
     lista: []
@@ -85,7 +85,7 @@ const DIAS = {
     texto: "Según tú yo no quería jugar a esto, pero me parece guay, la pena es que soy más listo que tú y te aburrirías.",
     lista: []
   },
-  13: {
+  6: {
     foto: "img/dia-13.jpg",
     texto: [
       "Esto es un juego de mesa en el cual hay que pensar un poco, lo vi hace tiempo en TikTok y me moló, creo que a ti también te va a molar, una pena que no me vayas a ganar nunca.",
