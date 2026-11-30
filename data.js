@@ -11,8 +11,8 @@ const DIAS = {
     cubrir: true,
     vale: { ruta: "img/vale-cena.svg", archivo: "vale-cena.png", alt: "Vale por una cena o comida guarra, igual más adelante hay alguna cena mejor... se puede canjear cuando la jefa quiera" },
     texto: [
-      "Dentro de este calendario va a haber cosas que te dé en mano y otras virtuales, porque si me tienes que ver 24 días seguidos acabarías hasta la polla de mí.",
-      "Pulsa el botón para ver el regalo de hoy."
+      "Somos unos gordos y este regalo no es nada del otro mundo, la verdad, pero guárdatelo para un día que la cena sea cara o no tengas dinero; si lo usas, invito yo seguro.",
+      "A poder ser que no sea un KFC o un McDonald's, pero tampoco me quejaría si es uno de esos."
     ],
     lista: []
   },
