@@ -88,8 +88,8 @@ const DIAS = {
   6: {
     foto: "img/dia-13.jpg",
     texto: [
-      "Esto es un juego de mesa en el cual hay que pensar un poco, lo vi hace tiempo en TikTok y me moló, creo que a ti también te va a molar, una pena que no me vayas a ganar nunca.",
-      "A ver si hace buen día y nos vemos y lo podemos probar hoy."
+      "Ya se me escapó el domingo pasado que era un juego de mesa, pero bueno, a ver si podemos probarlo hoy.",
+      "Me disculpo de antemano por todos los enfados que te vas a pillar por perder todo el rato."
     ],
     lista: []
   },
