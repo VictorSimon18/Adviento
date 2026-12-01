@@ -122,7 +122,8 @@ const DIAS = {
     foto: "img/dia-20.jpg",
     texto: [
       "Cuando empecé a salir contigo dejé la ludopatía, pero este regalo tiene que ver con ella (en mayor o menor medida).",
-      "Sé que igual no hace mucha gracia acabar la colección así, pero tenía que hacerlo."
+      "Nos hemos dejado mucho dinero en esto (casi todo yo) y no se podía quedar así.",
+      "Después del entreno nos vemos y te lo doy."
     ],
     lista: []
   },
