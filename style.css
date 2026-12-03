@@ -380,4 +380,5 @@ h1 {
   background: linear-gradient(#f4d779, #d4a63a);
   cursor: pointer;
 }
+a.btn-vale { display: block; text-align: center; text-decoration: none; }
 .btn-vale:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }

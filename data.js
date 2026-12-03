@@ -9,11 +9,12 @@ const DIAS = {
   4: {
     foto: "img/dia-02.jpg",
     cubrir: true,
-    vale: { ruta: "img/vale-cena.svg", archivo: "vale-cena.png", alt: "Vale por una cena o comida guarra, igual más adelante hay alguna cena mejor... se puede canjear cuando la jefa quiera" },
     texto: [
-      "Somos unos gordos y este regalo no es nada del otro mundo, la verdad, pero guárdatelo para un día que la cena sea cara o no tengas dinero; si lo usas, invito yo seguro.",
-      "A poder ser que no sea un KFC o un McDonald's, pero tampoco me quejaría si es uno de esos."
+      "Esta app no sé si te va a molar, pero me quedaba sin ideas.",
+      "En principio este regalo iba a ser un vale como el de ayer, pero para una cena basura; pero como no necesitamos un vale para cenar 3 veces en el McDonald's a la semana, lo he querido cambiar.",
+      "Este es el enlace para usarlo en Google directamente. Cuando lo veas, avísame y te ayudo a instalarlo bien."
     ],
+    enlace: { url: "https://victorsimon18.github.io/AppGordos/", texto: "Abrir la app" },
     lista: []
   },
   7: {

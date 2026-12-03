@@ -289,6 +289,18 @@ function renderContenido(dia) {
     p.textContent = t;
     texto.appendChild(p);
   });
+  if (datos.enlace) {   // botón que abre un enlace externo en otra pestaña
+    const caja = document.createElement("div");
+    caja.className = "vale-caja";
+    const enl = document.createElement("a");
+    enl.className = "btn-vale";
+    enl.href = datos.enlace.url;
+    enl.target = "_blank";
+    enl.rel = "noopener noreferrer";
+    enl.textContent = datos.enlace.texto;
+    caja.appendChild(enl);
+    texto.appendChild(caja);
+  }
   if (datos.vale) texto.appendChild(crearBotonVale(datos.vale));
   if ((datos.lista || []).length) {
     const ul = document.createElement("ul");
