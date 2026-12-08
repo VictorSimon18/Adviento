@@ -12,8 +12,8 @@ const CLAVE_STORAGE = "adviento-2026-abiertas";
 // Qué día va en cada celda del grid (las letras son las de grid-template-areas
 // en style.css). Cambia aquí los números para recolocar los días.
 const DIA_POR_CELDA = {
-  a: 1,  b: 15, c: 14,  d: 19, e: 11, f: 22,
-  g: 24, h: 20,  i: 6, j: 10,  k: 17, l: 9,
+  a: 1,  b: 15, c: 9,  d: 19, e: 11, f: 22,
+  g: 24, h: 20,  i: 6, j: 10,  k: 17, l: 14,
   m: 21, n: 4,  o: 7, p: 13,  q: 2, r: 3,
   s: 5,  t: 23, u: 18,  v: 16, w: 12, x: 8
 };

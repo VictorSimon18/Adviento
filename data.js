@@ -17,7 +17,7 @@ const DIAS = {
     enlace: { url: "https://victorsimon18.github.io/AppGordos/", texto: "Abrir la app" },
     lista: []
   },
-  14: {
+  9: {
     foto: "img/dia-03.jpg",
     cubrir: "center 70%",
     texto: "Este regalo no sabía bien cómo hacerlo. Primero compré una cosa, luego vi otra y cambié, pero manteniendo la esencia. Creo que puede molar y lo podemos hacer juntos si me dejas.",
@@ -60,7 +60,7 @@ const DIAS = {
     texto: "Seguimos con los regalos de comida. Hace poco me hiciste una tú y la quiero intentar mejorar, a ver si adivinas el sabor.",
     lista: []
   },
-  9: {
+  14: {
     foto: "img/dia-09.jpg",
     vale: { ruta: "img/vale-casa.svg", archivo: "vale-casa.png", alt: "Vale por una casa, a canjear dentro de unos años, ojalá que no" },
     texto: [
