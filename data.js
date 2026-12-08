@@ -20,7 +20,11 @@ const DIAS = {
   9: {
     foto: "img/dia-03.jpg",
     cubrir: "center 70%",
-    texto: "Este regalo no sabía bien cómo hacerlo. Primero compré una cosa, luego vi otra y cambié, pero manteniendo la esencia. Creo que puede molar y lo podemos hacer juntos si me dejas.",
+    texto: [
+      "Este regalo me ha costado pensar cómo hacerlo. La idea original la tenía desde el principio, pero justo ayer di con la tecla para que el regalo estuviera guay.",
+      "Me ha costado hacerlo y espero que me haya quedado bien.",
+      "Creo que va a estar bien para decorar el coche."
+    ],
     lista: []
   },
   5: {
