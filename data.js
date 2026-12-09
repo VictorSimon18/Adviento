@@ -3,7 +3,11 @@
 const DIAS = {
   10: {
     foto: "img/dia-01.jpg",
-    texto: "Este es un regalo que veo necesario para nuestro coche. Esto lo estoy preparando con tiempo, así que espero que tengamos ya la manta, porque este regalo combina muy bien con ella. A ver si te gusta, por lo menos no se te romperá el cuello cuando te duermas.",
+    texto: [
+      "Este regalo no tendría que hacértelo, pero veo que o lo hago yo o no lo vas a hacer tú.",
+      "Faltarán cosas que tendremos que comprar, pero voy a poner lo necesario.",
+      "Mira en la guantera."
+    ],
     lista: []
   },
   4: {
@@ -21,9 +25,9 @@ const DIAS = {
     foto: "img/dia-03.jpg",
     cubrir: "center 70%",
     texto: [
-      "Este regalo no tendría que hacértelo, pero veo que o lo hago yo o no lo vas a hacer tú.",
-      "Faltarán cosas que tendremos que comprar, pero voy a poner lo necesario.",
-      "Mira en la guantera."
+      "Este regalo me ha costado pensar cómo hacerlo. La idea original la tenía desde el principio, pero justo ayer di con la tecla para que el regalo estuviera guay.",
+      "Me ha costado hacerlo y espero que me haya quedado bien.",
+      "Creo que va a estar bien para decorar el coche."
     ],
     lista: []
   },
