@@ -82,7 +82,11 @@ const DIAS = {
   },
   11: {
     foto: "img/dia-11.jpg",
-    texto: "Creo que este te va a molar. De algo sirve entrar a la tienda Lego siempre que pasamos por delante.",
+    texto: [
+      "El regalo de hoy te va a servir mucho en esos días de coche en los que te me quedas medio dormida.",
+      "Pega mucho con una cosa que compramos hace poco.",
+      "Cuando nos veamos lo pruebas, que además hoy es un buen día para usarlo."
+    ],
     lista: []
   },
   12: {
