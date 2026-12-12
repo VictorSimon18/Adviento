@@ -95,7 +95,11 @@ const DIAS = {
   },
   12: {
     foto: "img/dia-12.jpg",
-    texto: "Según tú yo no quería jugar a esto, pero me parece guay, la pena es que soy más listo que tú y te aburrirías.",
+    texto: [
+      "Hacer 24 regalos es jodido y he tenido que pensar muchas tonterías.",
+      "El de hoy es de esos que vas a abrir y te vas a descojonar pensando «¿para qué compro eso?», pero yo creo que te va a molar tajo.",
+      "Como te dije ayer, también pega para las noches frías en el coche, pero también en casa."
+    ],
     lista: []
   },
   6: {
