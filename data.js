@@ -51,7 +51,11 @@ const DIAS = {
   },
   13: {
     foto: "img/dia-06.jpg",
-    texto: "Hacer 24 regalos no es fácil, y más a ti que nunca quieres nada, así que he tenido que pensar muchas chorradas y creo que esta te va a molar.",
+    texto: [
+      "Según tú yo no quería esto, pero me parece bastante guay.",
+      "Es un regalo de un solo uso, pero yo creo que nos durará un buen rato y nos va a provocar más de un enfado.",
+      "A ver si estas Navidades podemos usarlo."
+    ],
     lista: []
   },
   1: {
