@@ -76,8 +76,9 @@ const DIAS = {
     foto: "img/dia-09.jpg",
     vale: { ruta: "img/vale-casa.svg", archivo: "vale-casa.png", alt: "Vale por una casa, a canjear dentro de unos años, ojalá que no" },
     texto: [
-      "Este regalo vas a tener que esperarte a usarlo unos cuantos años (ojalá que no).",
-      "Úsalo cuando veas…"
+      "Esta es la segunda vez que te lo regalo, pero es algo que nunca falla.",
+      "Ya iremos un día a que la uses.",
+      "Y no voy a decir nada más porque si no lo adivinas."
     ],
     lista: []
   },
