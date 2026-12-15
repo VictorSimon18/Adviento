@@ -120,10 +120,10 @@ const DIAS = {
   },
   15: {
     foto: "img/dia-15.jpg",
+    vale: { ruta: "img/vale-cena-sushi.svg", archivo: "vale-cena-sushi.png", alt: "Vale por una cena de sushi, para canjear el viernes si quieres, viniendo a casa" },
     texto: [
-      "Como el jueves vas a ir a esta tienda, así lo aprovechas.",
-      "No te lo he podido dar en físico porque ha sido imposible.",
-      "Y todo para luego chuparte y que sirva de poco."
+      "Cambio de planes, hoy vas a tener este vale.",
+      "Te lo doy hoy y así lo puedes canjear el viernes (si quieres) si vienes a casa."
     ],
     lista: []
   },
