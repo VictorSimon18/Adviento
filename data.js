@@ -120,7 +120,11 @@ const DIAS = {
   },
   15: {
     foto: "img/dia-15.jpg",
-    texto: "Como el último que te compré fue un poco pocho, este es mejor. Espero que te entre bien en el dedo.",
+    texto: [
+      "Como el jueves vas a ir a esta tienda, así lo aprovechas.",
+      "No te lo he podido dar en físico porque ha sido imposible.",
+      "Y todo para luego chuparte y que sirva de poco."
+    ],
     lista: []
   },
   16: { foto: "img/dia-16.jpg", cubrir: "center 30%", lista: ["Elemento 1", "Elemento 2", "Elemento 3"] },
