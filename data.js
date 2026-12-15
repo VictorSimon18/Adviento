@@ -128,7 +128,15 @@ const DIAS = {
     ],
     lista: []
   },
-  16: { foto: "img/dia-16.jpg", cubrir: "center 30%", lista: ["Elemento 1", "Elemento 2", "Elemento 3"] },
+  16: {
+    foto: "img/dia-16.jpg",
+    cubrir: "center 30%",
+    texto: [
+      "Lo de hoy no lo vas a ver hasta que nos veamos, y no quiero darte pistas.",
+      "Si no nos vemos, también lo podrás ver tranquila."
+    ],
+    lista: []
+  },
   17: { foto: "img/dia-17.jpg", lista: ["Elemento 1", "Elemento 2", "Elemento 3"] },
   8: {
     foto: "img/dia-18.jpg",
