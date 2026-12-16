@@ -131,10 +131,7 @@ const DIAS = {
   16: {
     foto: "img/dia-16.jpg",
     cubrir: "center 30%",
-    texto: [
-      "Lo de hoy no lo vas a ver hasta que nos veamos, y no quiero darte pistas.",
-      "Si no nos vemos, también lo podrás ver tranquila."
-    ],
+    texto: "Abre el juego a ver si hay alguna actualización.",
     lista: []
   },
   17: { foto: "img/dia-17.jpg", lista: ["Elemento 1", "Elemento 2", "Elemento 3"] },
