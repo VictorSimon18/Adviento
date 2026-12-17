@@ -134,7 +134,16 @@ const DIAS = {
     texto: "Abre el juego a ver si hay alguna actualización.",
     lista: []
   },
-  17: { foto: "img/dia-17.jpg", lista: ["Elemento 1", "Elemento 2", "Elemento 3"] },
+  17: {
+    foto: "img/dia-17.jpg",
+    texto: [
+      "Esta app le vamos a dar buen uso yo creo.",
+      "Mírala y a ver si te mola.",
+      "Te tendré que ayudar a configurar la sincronización 🤓☝️"
+    ],
+    enlace: { url: "https://victorsimon18.github.io/AppPelis/?v=2", texto: "Abrir la app" },
+    lista: []
+  },
   8: {
     foto: "img/dia-18.jpg",
     texto: "Este regalo lo vamos a guardar hasta que tengamos nuestra casa, va a ser nuestro primer adorno navideño.",
