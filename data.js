@@ -69,7 +69,10 @@ const DIAS = {
   },
   18: {
     foto: "img/dia-08.jpg",
-    texto: "Seguimos con los regalos de comida. Hace poco me hiciste una tú y la quiero intentar mejorar, a ver si adivinas el sabor.",
+    texto: [
+      "Luego, cuando acabemos de cenar y estemos tranquilos, te lo doy.",
+      "Lo tengo hace un par de días y lo estoy pasando mal viéndolo y no pudiendo dártelo."
+    ],
     lista: []
   },
   14: {
@@ -146,10 +149,7 @@ const DIAS = {
   },
   8: {
     foto: "img/dia-18.jpg",
-    texto: [
-      "Luego, cuando acabemos de cenar y estemos tranquilos, te lo doy.",
-      "Lo tengo hace un par de días y lo estoy pasando mal viéndolo y no pudiendo dártelo."
-    ],
+    texto: "Este regalo lo vamos a guardar hasta que tengamos nuestra casa, va a ser nuestro primer adorno navideño.",
     lista: []
   },
   19: {
