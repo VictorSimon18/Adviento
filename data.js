@@ -44,8 +44,7 @@ const DIAS = {
     foto: "img/dia-05.jpg",
     vale: { ruta: "img/vale.svg", archivo: "vale-cervezas.png", alt: "Vale por varias cervezas o tintos (un solo uso, bueno, o varios)" },
     texto: [
-      "Hoy es domingo y coincide con que hacemos 9 putos meses, así que ¿qué mejor regalo que irnos a echar unas cervezas o unos tintos para celebrarlo?",
-      "Pulsa el botón para descargarte el vale."
+      "Hoy hacemos nueve meses, pero no nos vamos a ver, así que usa esto un buen día."
     ],
     lista: []
   },
