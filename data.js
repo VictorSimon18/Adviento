@@ -153,6 +153,7 @@ const DIAS = {
   },
   19: {
     foto: "img/dia-19.jpg",
+    texto: "Ya que no te gustó mucho mi súper tarta de queso, a ver si por lo menos el ingrediente principal te mola.",
     lista: []
   },
   2: {
