@@ -168,6 +168,7 @@ const DIAS = {
   21: {
     foto: "img/dia-21.jpg",
     cubrir: "center 15%",
+    texto: "Esto nos va a venir bien para el coche, así no estará tan tan sucio y no me echarás la bronca tanto.",
     lista: []
   },
   22: {
