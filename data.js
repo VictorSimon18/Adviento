@@ -174,10 +174,6 @@ const DIAS = {
   22: {
     foto: "img/dia-22.jpg",
     cubrir: "center 10%",
-    texto: [
-      "El regalo de hoy es algo que se me hace difícil regalarte porque me da mucha vergüenza. Espero que nos podamos ver esta tarde y te lo pueda dar, si no otro día.",
-      "Cuando estés en el coche abre el maletero y lo tendrás."
-    ],
     lista: []
   },
   23: {
