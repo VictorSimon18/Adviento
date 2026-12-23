@@ -180,18 +180,10 @@ const DIAS = {
   23: {
     foto: "img/dia-23.jpg",
     vale: { ruta: "img/vale-sushi.svg", archivo: "vale-sushi.png", alt: "Vale por sushi, a ver si consigues que me guste y no me ponga malo otra vez" },
-    texto: [
-      "Igual este es uno de los regalos que más ilusión te hace, pero yo tengo poca gana, pero por ti lo que sea.",
-      "Úsalo y un día vamos al Carrefour, al Costco o a algún buffet y a ver si consigues que me guste y no me ponga malo otra vez."
-    ],
     lista: []
   },
   24: {
     foto: "img/dia-24.jpg",
-    texto: [
-      "Último regalo del año, quería que fuera algo especial que te recordase a mí, espero poder verte hoy y dártelo.",
-      "Te amo."
-    ],
     lista: []
   }
 };
