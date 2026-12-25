@@ -184,6 +184,8 @@ const DIAS = {
   },
   24: {
     foto: "img/dia-24.jpg",
+    vale: { ruta: "img/vale-reyes.svg", archivo: "vale-reyes.png", alt: "Vale por tus regalos de Reyes, se canjea el día de Reyes" },
+    texto: "Aquí tienes tu vale para los regalos de Reyes.",
     lista: []
   }
 };
